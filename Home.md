@@ -5,7 +5,7 @@ During the 10 week Fall 2018 term our team of four undergraduate students will c
 The class project requirements are available [here](https://github.com/jf-psu/PSU_ECE411_2018_Team8/wiki/Project-Requirements)
 
 # Current Work
-Developing formal requirements for Solar Cell Power Tester
+Developing formal [requirements for Solar Cell Power Tester](https://github.com/jf-psu/PSU_ECE411_2018_Team8/wiki/Solar-Cell-Tester-Project-Requirements)
 
 # Next Steps
 Create rough schematic and start prototyping with Arduino
